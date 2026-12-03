@@ -113,16 +113,15 @@ Los archivos de db4o se crean junto al ejecutable, en `bin/Debug/net6.0-windows/
 └── MultiBD.sln
 ```
 
-## ⚠️ Limitaciones conocidas
+## 📝 Notas
 
 Es un proyecto académico, no una aplicación de producción:
 
 - Las sentencias SQL se construyen concatenando texto, lo que abre la puerta a inyección SQL.
-- La actualización de `Catalogo` y `Clientes` no filtra por ID, así que modifica **todas** las filas de la tabla.
 - No hay validación de tipos ni manejo detallado de errores.
 - db4o está descontinuado.
 
-Si quieres reutilizar el proyecto, empieza por parametrizar las consultas y añadir `WHERE` a los `UPDATE`.
+Si quieres reutilizar el proyecto, empieza por parametrizar las consultas.
 
 ---
 
